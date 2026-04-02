@@ -1,0 +1,13 @@
+.app-contianer{
+ text-align: center;
+ padding: 10px;
+ margin: 20px;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.heading{
+  font-size: 30px;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
